@@ -15,7 +15,7 @@ Passionate about the intersection of Computer Science, Data Analytics, Artificia
 
 Currently serving as **Ambassador (Islamiyat Mentor)** at **SochBadloByMAK (SBBM)**, I focus on conceptual learning, creative assessment design, critical thinking and meaningful student engagement.
 
-Through **Mubeenfolio**, I document my professional development, technical exploration, independent projects and continuous learning journey.
+Through **MUBEENFOLIO**, my independent professional portfolio, I document my professional experiences, credentials, creative projects, technical exploration and continuous learning journey.
 
 ## Areas of Interest
 
@@ -23,33 +23,111 @@ Through **Mubeenfolio**, I document my professional development, technical explo
 - Artificial Intelligence & Emerging Technologies
 - Data Science & Statistical Analysis
 - Educational Technology & Innovation
+- AI-Assisted Media Production
 - Leadership & Strategic Thinking
 - Creative Problem-Solving
 
+## Skills & Competencies
+
+<p>
+  <img src="https://img.shields.io/badge/Generative_AI-000000?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Prompt_Engineering-4285F4?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Video_Generation-B8860B?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/AI_Image_Generation-8E44AD?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Digital_Storytelling-34495E?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Academic_Mentorship-27AE60?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Leadership-D4AC0D?style=for-the-badge"/>
+</p>
+
 ## Professional Experience
 
-**Ambassador (Islamiyat Mentor) — Grade 11**  
-**SochBadloByMAK (SBBM)**
+### Ambassador (Islamiyat Mentor) — Grade 11 FBISE
 
-- Academic assessment design and evaluation
-- Student engagement and conceptual learning
-- Creative educational initiatives
-- Performance analysis and academic mentorship
-- Development of interactive learning strategies
+**SochBadloByMAK (SBBM)**  
+**Status:** Currently Serving
+
+- Academic mentorship and examination preparation
+- Conceptual quiz and assessment development
+- Academic evaluation and constructive feedback
+- Student engagement and participation management
+- Interactive learning initiatives
+- Academic result management
+- Promotion of critical thinking and conceptual understanding
+
+## Credentials & Achievements
+
+### Google Cloud — Generate and Edit Media in Agent Platform
+
+**Credential:** Completion Badge  
+**Issued:** December 2026
+
+**Learning Areas:**
+
+- Generative Artificial Intelligence
+- Natural Language Image Editing
+- AI Video Generation
+- Structured Prompt Engineering
+- Cinematic Composition
+- Reference-Based Media Generation
+
+[Verify Official Google Cloud Credential](https://www.skills.google/public_profiles/51bdf463-4cb4-4e0a-8674-e180d3bdbfaa/badges/30055086)
+
+[View Achievement Announcement](https://lnkd.in/p/gTdM-8VG)
+
+## Featured Projects
+
+### 01 — MUBEENFOLIO: Beyond the Ordinary
+
+An AI-assisted cinematic brand film developed as part of my independent professional portfolio.
+
+**Project Focus:**
+
+- AI-Assisted Video Production
+- Prompt Engineering
+- Creative Direction
+- Cinematic Storytelling
+- Visual Identity Development
+- Multi-Platform Personal Branding
+
+**Status:** Completed — December 2026
+
+[View Project Showcase](https://lnkd.in/p/gwQFQQJ8)
+
+### 02 — Beyond the Classroom
+
+A professional multimedia showcase documenting my ongoing educational mentorship and leadership experience at SBBM.
+
+**Project Focus:**
+
+- Professional Experience Documentation
+- Educational Leadership
+- Visual Storytelling
+- Social Media Content Production
+- Short-Form Video Editing
+- Audience Retention Analysis
+
+**Status:** Completed — December 2026
+
+[Watch on YouTube](https://youtube.com/shorts/9I9t4QRst3o) | [Watch on Instagram](https://instagram.com/reel/DgcSX97vHjY/?hvrq=MTRjanc0OXczODhrdQ==)
 
 ## Professional Development Roadmap
 
+- [x] Establish MUBEENFOLIO Professional Portfolio
+- [x] Generative AI Media Production Fundamentals
+- [x] Google Cloud Course Completion Badge
+- [x] First AI-Assisted Cinematic Brand Film
+- [x] Professional Experience Multimedia Showcase
 - [ ] IBM Data Fundamentals
 - [ ] Data Analytics & Visualisation
 - [ ] Python Programming
 - [ ] Harvard CS50 Python
 - [ ] Independent Educational Technology Projects
 
-## Upcoming Project
+## Upcoming Technical Project
 
 ### EduMetrics — Student Performance Analytics
 
-A proposed educational analytics project focused on transforming academic assessment data into meaningful and actionable insights.
+A proposed educational analytics project focused on transforming anonymised academic assessment data into meaningful and actionable insights.
 
 **Project Objectives:**
 
@@ -60,6 +138,8 @@ A proposed educational analytics project focused on transforming academic assess
 - Targeted academic improvement strategies
 
 **Status:** Planning and skill development.
+
+**Planned Platforms:** GitHub & Kaggle
 
 ## Connect With Me
 
@@ -85,5 +165,6 @@ A proposed educational analytics project focused on transforming academic assess
 
 <p align="center">
   <b>M U B E E N F O L I O</b><br>
+  Beyond the Ordinary<br>
   Knowledge · Creativity · Purpose
 </p>
